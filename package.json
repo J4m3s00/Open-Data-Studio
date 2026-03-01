@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "gen": "cargo xtask gen && npm --prefix frontend run gen:zod --silent"
+  }
+}

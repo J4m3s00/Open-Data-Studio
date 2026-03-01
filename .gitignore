@@ -1,0 +1,10 @@
+target
+node_modules
+keys
+
+.env
+
+Cargo.lock
+package-lock.json
+
+frontend/src/routeTree.gen.ts
