@@ -1,7 +1,7 @@
 use std::{fs, path::Path};
 
 use anyhow::Context;
-use backend::models::{auth, notes};
+use backend::models::auth;
 use schemars::Schema;
 
 macro_rules! schemas {
@@ -23,14 +23,6 @@ fn main() -> anyhow::Result<()> {
                 auth::RegisterRequest,
                 auth::LoginRequest,
                 auth::TokenResponse
-            ],
-        ),
-        (
-            "Notes",
-            schemas![
-                notes::CreateNoteRequest,
-                notes::UpdateNoteRequest,
-                notes::NoteResponse
             ],
         ),
     ];

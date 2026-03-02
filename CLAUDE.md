@@ -156,15 +156,6 @@ The app implements a secure JWT + refresh token rotation pattern:
 - Migration: `backend/migrations/20251124212748_auth.up.sql`
 - Reference: `actix_auth_example.md` (detailed auth implementation guide)
 
-### Example Features
-
-The template includes a working Notes CRUD feature to demonstrate the full stack:
-- **Backend**: Database migrations, models, API endpoints in `backend/src/api/notes/`
-- **Frontend**: React component with TanStack Query in `frontend/src/routes/_protected/notes/`
-- **Type Safety**: Full type generation from Rust → JSON Schema → Zod → TypeScript
-
-You can use this as a reference when building your own features, or remove it if not needed.
-
 ### Type Safety Pipeline
 
 ```
@@ -225,11 +216,7 @@ When using this as a template for a new project:
    - Change database name in `compose.dev.yaml`
    - Update CORS origins for your domain
 
-3. **Review example features:**
-   - The Notes feature is a working example - you can remove it or keep it as reference
-   - Use it as a pattern for building your own features
-
-4. **Follow SETUP.md** for detailed initialization steps
+3. **Follow SETUP.md** for detailed initialization steps
 
 ## Development Notes
 

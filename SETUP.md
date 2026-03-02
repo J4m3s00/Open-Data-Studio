@@ -106,7 +106,6 @@ cd ..
 Expected output:
 ```
 Applied 20251124212748/migrate auth
-Applied 20260113180917/migrate create notes table
 ```
 
 ### 4. Generate JWT Keys
@@ -191,11 +190,9 @@ This runs:
 
 Expected output in `schemas/` directory:
 - `Auth.json`
-- `Notes.json`
 
 Expected output in `frontend/src/generated/`:
 - `Auth.ts`
-- `Notes.ts`
 
 ### 8. Start Development Servers
 
@@ -226,8 +223,6 @@ Expected output:
 1. Open http://localhost:5173 in your browser
 2. Click "Register" and create an account
 3. Login with your credentials
-4. Navigate to "Notes" to test the example CRUD feature
-5. Create, edit, and delete some notes
 
 ## Customization Checklist
 
@@ -253,7 +248,6 @@ After setup, customize the template for your project:
 
 ### Features
 
-- [ ] Review and customize the Notes example (or remove it)
 - [ ] Add your domain-specific features
 - [ ] Update database migrations as needed
 - [ ] Add new API endpoints following the patterns
@@ -300,9 +294,8 @@ Now that your template is set up:
    - `actix_auth_example.md` - Authentication implementation details
    - `AUTH_SECURITY_TODO.md` - Security checklist
 
-2. **Explore the example features:**
+2. **Explore the features:**
    - Authentication flow (register, login, logout)
-   - Notes CRUD operations
    - Type-safe API communication
 
 3. **Start building:**

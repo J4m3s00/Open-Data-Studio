@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:15
-    container_name: ruct-db
+    container_name: open-data-studio-db
     environment:
       POSTGRES_DB: database
       POSTGRES_USER: postgres

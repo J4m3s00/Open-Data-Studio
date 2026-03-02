@@ -38,12 +38,6 @@ function ProtectedLayout() {
             >
               Home
             </Link>
-            <Link
-              to="/notes"
-              className="text-foreground hover:text-foreground/80 font-medium"
-            >
-              Notes
-            </Link>
           </div>
           <div>
             <Button onClick={logout} variant="outline">

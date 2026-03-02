@@ -8,3 +8,6 @@ Cargo.lock
 package-lock.json
 
 frontend/src/routeTree.gen.ts
+
+frontend/src/generated
+schemas
